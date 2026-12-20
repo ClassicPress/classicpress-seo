@@ -19,6 +19,7 @@ const scripts = {
 	'assets/admin/src/common.js': 'assets/admin/js/common.js',
 	'assets/admin/src/option-panel.js': 'assets/admin/js/option-panel.js',
 	'assets/admin/src/import-export.js': 'assets/admin/js/import-export.js',
+	'assets/admin/src/post-list.js': 'assets/admin/js/post-list.js',
 	'assets/admin/src/validate.js': 'assets/admin/js/validate.js',
 	'assets/admin/src/dashboard.js': 'assets/admin/js/dashboard.js',
 	'assets/admin/src/acf.js': 'assets/admin/js/acf.js',
