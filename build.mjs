@@ -11,9 +11,7 @@ import { writeFileSync } from 'node:fs'
  * Script entries: source file => built file.
  * The built files are in git, because the release ZIP ships them.
  */
-const scripts = {
-	'includes/modules/acf/assets/main.js': 'assets/admin/js/acf-analysis.js',
-}
+const scripts = {}
 
 /**
  * Style entries: source file => built file.
