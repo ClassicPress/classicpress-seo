@@ -1,0 +1,81 @@
+@use '../../variables' as *;
+
+$active: #2d822d;
+$error: #ee6a5e;
+
+.#{$namespace}-welcome-text {
+	padding: 10px 30px;
+	border: 1px solid #d8d8d8;
+	border-radius: 3px;
+	box-shadow: 4px 4px 20px rgba(0, 0, 0, 0.12);
+
+	p.#{$namespace}-text {
+		margin-right: 0;
+	}
+}
+
+.#{$namespace}-box {
+	header .button {
+		font-weight: 600;
+		position: absolute;
+		top: 16px;
+		right: 20px;
+		color: #fff;
+		border: 0;
+		border-radius: 4px;
+		box-shadow: none;
+	}
+
+	&.status-green header {
+		h3 {
+			color: $active;
+		}
+
+		.button {
+			background: $active;
+		}
+	}
+
+	&.status-red header {
+		h3 {
+			color: $error;
+		}
+
+		.button {
+			background: $error;
+		}
+	}
+
+	.regular-text.fullwidth {
+		width: 100%;
+		margin-top: 5px;
+		padding: 12px;
+		vertical-align: top;
+		color: #777;
+		border-color: #ddd;
+		background: #e5e5e5;
+		box-shadow: none !important;
+
+		&:focus {
+			background: #f5f5f5;
+		}
+	}
+
+	.frm-gather-data {
+		overflow: hidden;
+
+		input {
+			float: left;
+			margin-top: 6px;
+			margin-right: 8px;
+			margin-left: 1px;
+		}
+
+		label {
+			line-height: 1.6;
+			float: left;
+			width: 97%;
+			color: #8c8c8c;
+		}
+	}
+}

@@ -1,0 +1,101 @@
+@use '../../variables' as *;
+
+%inputs {
+	display: block;
+	margin: 0;
+	padding: 10px 15px;
+	border-color: $border;
+	border-radius: 3px 0 0 3px;
+	box-shadow: none !important;
+	height: 43px;
+	width: 150px;
+}
+
+.#{$namespace}-search-options {
+	float: right;
+
+	.search-field {
+		position: relative;
+		float: left;
+
+		input {
+			@extend %inputs;
+			width: 300px;
+			padding-left: 42px;
+			border-right: 0;
+		}
+
+		i,
+		em {
+			cursor: pointer;
+			-webkit-transform: translateY(-50%);
+			transform: translateY(-50%);
+			position: absolute;
+			top: 50%;
+			left: 13px;
+		}
+
+		em {
+			right: 8px;
+			left: auto;
+			display: none;
+
+			.searching & {
+				display: block;
+			}
+		}
+	}
+
+	select {
+		@extend %inputs;
+		float: left;
+		cursor: pointer;
+		background: #f6f6f6;
+	}
+}
+
+.#{$namespace}-wrap-settings {
+	&.search-no-results .#{$namespace}-setting-search-empty {
+		font-size: 2em;
+		font-weight: 400;
+		display: block;
+		padding: 25px 0;
+		text-align: center;
+	}
+}
+
+.#{$namespace}-search-dropdown {
+	z-index: 10;
+	display: none;
+	overflow: auto;
+	max-width: 450px;
+	border: 1px solid $border;
+	background: #fff;
+	position: absolute;
+	top: 42px;
+	right: 37px;
+	height: 220px;
+	width: 80%;
+
+	.cmb-row {
+		padding: 10px;
+		cursor: pointer;
+		border-bottom: 1px solid $border;
+
+		.cmb2-metabox-description {
+			font-size: 12px;
+		}
+
+		&:hover {
+			background: #f6f6f6;
+		}
+	}
+
+	&.empty:before {
+		font-size: 1.2em;
+		font-style: italic;
+		display: block;
+		padding: 20px;
+		content: 'Nothing found.';
+	}
+}

@@ -1,0 +1,24 @@
+@use '../../variables' as *;
+
+.#{$namespace}-list-icon {
+	margin: 0;
+
+	li {
+		span:before {
+			font-size: 30px;
+			height: 35px;
+			width: 40px;
+		}
+
+		> div {
+			overflow: hidden;
+		}
+
+		strong {
+			font-weight: 600;
+			display: block;
+			margin-bottom: -0.8em;
+			color: #000;
+		}
+	}
+}

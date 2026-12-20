@@ -31,7 +31,14 @@ const scripts = {
 /**
  * Style entries: source file => built file.
  */
-const styles = {}
+const styles = {
+	'assets/admin/scss/dashboard.scss': 'assets/admin/css/dashboard.css',
+	'assets/admin/scss/option-panel.scss': 'assets/admin/css/option-panel.css',
+	'assets/admin/scss/post-list.scss': 'assets/admin/css/post-list.css',
+	'assets/front/scss/cpseo-contact-info.scss': 'assets/front/css/cpseo-contact-info.css',
+	'assets/front/scss/cpseo-seo-score.scss': 'assets/front/css/cpseo-seo-score.css',
+	'assets/front/scss/cpseo-snippet.scss': 'assets/front/css/cpseo-snippet.css',
+}
 
 /**
  * Packages that ClassicPress loads as scripts. The bundle reads them from

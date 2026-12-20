@@ -1,0 +1,151 @@
+@use '../../variables' as *;
+
+$active: #2d822d;
+
+.module-listing .#{$namespace}-box {
+	min-height: 140px;
+	padding: 12px;
+	border: 1px solid #d8d8d8;
+
+	> .dashicons {
+		font-size: 32px;
+		float: left;
+		color: #ccc;
+		height: 32px;
+		width: 32px;
+	}
+
+	header {
+		overflow: hidden;
+		padding: 2px 10px 0;
+		border: 0;
+	}
+
+	.module-settings {
+		display: none;
+		font-size: 17px;
+		line-height: 1.2;
+	}
+
+	.status {
+		clear: both;
+		box-sizing: border-box;
+		height: 40px;
+		margin-top: 15px;
+		padding: 4px 15px;
+		border: 1px solid $border;
+		border-radius: 3px;
+		background: #f9f9f9;
+
+		label {
+			line-height: 30px;
+			color: #727272;
+
+			span {
+				color: #e10f00;
+
+				&.active-text {
+					display: none;
+				}
+			}
+
+			&.#{$namespace}-tooltip span {
+				text-indent: 0;
+				color: #fff;
+			}
+		}
+
+		.#{$namespace}-switch {
+			float: right;
+			padding: 5px 0;
+
+			input {
+				display: none;
+
+				&:checked + label {
+					background: #58bb58;
+
+					&:after {
+						left: 6px;
+					}
+				}
+			}
+
+			label {
+				float: right;
+				height: 18px;
+				width: 36px;
+
+				&:after {
+					height: 14px;
+					width: 14px;
+				}
+			}
+
+			.#{$namespace}-tooltip {
+				span {
+					top: 50%;
+					right: 45px;
+					bottom: auto;
+					left: auto;
+					width: 110px;
+					-webkit-transform: translate3d(-70%, -50%, 0);
+					transform: translate3d(-70%, -50%, 0);
+
+					&:after {
+						top: 50%;
+						right: -8px;
+						left: auto;
+						width: 0;
+						height: 0;
+						content: '';
+						-webkit-transform: translate3d(0, -50%, 0);
+						transform: translate3d(0, -50%, 0);
+						border-width: 7px 0 7px 8px;
+						border-style: solid;
+						border-color: transparent transparent transparent #555d66;
+					}
+				}
+
+				&:hover span {
+					bottom: auto;
+					-webkit-transform: translate3d(0, -50%, 0);
+					transform: translate3d(0, -50%, 0);
+					opacity: 1;
+				}
+			}
+
+			.input-loading {
+				display: none;
+			}
+		}
+	}
+
+	&.active {
+		.module-settings {
+			display: block;
+		}
+
+		label span {
+			&.active-text {
+				display: inline-block;
+				color: $active;
+			}
+
+			&.inactive-text {
+				display: none;
+			}
+		}
+	}
+
+	&.saving .#{$namespace}-switch {
+		label {
+			display: none;
+		}
+
+		.input-loading {
+			display: block;
+			margin-top: 0;
+		}
+	}
+}
