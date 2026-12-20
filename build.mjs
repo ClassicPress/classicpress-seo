@@ -22,6 +22,8 @@ const scripts = {
 	'assets/admin/src/post-list.js': 'assets/admin/js/post-list.js',
 	'assets/admin/src/validate.js': 'assets/admin/js/validate.js',
 	'assets/admin/src/dashboard.js': 'assets/admin/js/dashboard.js',
+	'assets/admin/src/custom-fields.js': 'assets/admin/js/custom-fields.js',
+	'assets/admin/src/product-description.js': 'assets/admin/js/product-description.js',
 	'assets/admin/src/acf.js': 'assets/admin/js/acf.js',
 }
 
