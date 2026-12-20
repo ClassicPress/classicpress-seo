@@ -1,0 +1,34 @@
+@use '../../variables' as *;
+
+.#{$namespace}-wrap-settings {
+	width: 980px;
+	max-width: 98%;
+
+	.#{$namespace}-tabs-navigation {
+		.separator {
+			font-weight: 600;
+			display: block;
+			padding: 11px 15px;
+			border-left: 1px solid $gray;
+			background: #e9ecef;
+			color: #2d2d2d;
+		}
+	}
+
+	.#{$namespace}-tabs-content {
+		margin-bottom: 0;
+	}
+
+	.form-footer {
+		width: calc(100% - 200px);
+		margin-left: 200px;
+		padding: 20px;
+		border: 0;
+	}
+
+	.#{$namespace}-address-format {
+		.#{$namespace}-variables-dropdown {
+			height: 185px;
+		}
+	}
+}

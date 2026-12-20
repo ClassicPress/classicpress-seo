@@ -1,0 +1,37 @@
+@use '../../variables' as *;
+
+.#{$namespace}-console-db-info {
+	display: inline-block;
+	margin: 8px 8px 0 0;
+	padding: 5px 8px;
+	border-radius: 4px;
+	background: #f6f6f6;
+}
+
+#console_caching_control {
+	margin-bottom: 10px;
+}
+
+#console-updating-manually-progress {
+	position: relative;
+	display: none;
+	overflow: hidden;
+	margin: 10px 0;
+	padding: 8px;
+	border-radius: 4px;
+	background: #f6f6f6;
+
+	.progress {
+		overflow: hidden;
+		height: 100%;
+		padding: 8px;
+		transition: width 2s ease-in-out;
+		white-space: nowrap;
+		color: #fff;
+		border-radius: 3px;
+		background: #008ec2;
+		position: absolute;
+		top: 0;
+		left: 0;
+	}
+}

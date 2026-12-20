@@ -1,0 +1,23 @@
+{
+  "name": "classicpress-seo",
+  "private": true,
+  "license": "GPL-2.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@wordpress/autop": "2.5.1",
+    "esbuild": "0.28.2",
+    "lodash": "4.17.21",
+    "lodash-es": "4.17.21",
+    "parse-english": "4.1.2",
+    "parse-latin": "4.2.0",
+    "sass": "2.2.0",
+    "sentiment": "5.0.2",
+    "url": "0.11.0"
+  }
+}

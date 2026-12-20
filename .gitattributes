@@ -6,3 +6,6 @@
 .gitattributes export-ignore
 .github export-ignore
 sitemap-cache/* export-ignore
+build.mjs export-ignore
+package.json export-ignore
+package-lock.json export-ignore
