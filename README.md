@@ -37,6 +37,17 @@ This is a fork of Rank Math.
 - Role Manager
 - and more...
 
+## Build the assets
+
+The admin scripts are built from source with Node.js 20 or later. The built files are in git, because the release ZIP ships them. After you change a source file, run the build and commit the built file too.
+
+```
+npm install
+npm run build
+```
+
+`build.mjs` lists each source file and its built file.
+
 ## Support
 If you need support for Classic SEO or find a bug, you have threee choices:
 - create an issue on the [issues page](https://github.com/ClassicPress/classicpress-seo/issues)

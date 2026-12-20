@@ -1,0 +1,76 @@
+/**
+ * Build the admin scripts and styles.
+ *
+ * Usage: npm run build
+ */
+import * as esbuild from 'esbuild'
+import * as sass from 'sass'
+import { writeFileSync } from 'node:fs'
+
+/**
+ * Script entries: source file => built file.
+ * The built files are in git, because the release ZIP ships them.
+ */
+const scripts = {
+	'includes/modules/acf/assets/main.js': 'assets/admin/js/acf-analysis.js',
+}
+
+/**
+ * Style entries: source file => built file.
+ */
+const styles = {}
+
+/**
+ * Packages that ClassicPress loads as scripts. The bundle reads them from
+ * the page globals and does not include them. PHP must enqueue the matching
+ * script handle as a dependency.
+ */
+const globals = {
+	jquery: 'window.jQuery',
+	lodash: 'window.lodash',
+	'@wordpress/hooks': 'window.wp.hooks',
+}
+
+const globalsPlugin = {
+	name: 'globals',
+	setup( build ) {
+		const filter = new RegExp( '^(' + Object.keys( globals ).join( '|' ) + ')$' )
+
+		build.onResolve( { filter }, ( args ) => ( {
+			path: args.path,
+			namespace: 'globals',
+		} ) )
+
+		build.onLoad( { filter: /.*/, namespace: 'globals' }, ( args ) => ( {
+			contents: 'module.exports = ' + globals[ args.path ],
+			loader: 'js',
+		} ) )
+	},
+}
+
+async function buildScripts() {
+	for ( const [ source, target ] of Object.entries( scripts ) ) {
+		await esbuild.build( {
+			entryPoints: [ source ],
+			outfile: target,
+			bundle: true,
+			format: 'iife',
+			target: 'es2017',
+			minify: true,
+			legalComments: 'none',
+			plugins: [ globalsPlugin ],
+			logLevel: 'info',
+		} )
+	}
+}
+
+function buildStyles() {
+	for ( const [ source, target ] of Object.entries( styles ) ) {
+		const result = sass.compile( source, { style: 'compressed' } )
+		writeFileSync( target, result.css + '\n' )
+		console.log( 'Built ' + target )
+	}
+}
+
+await buildScripts()
+buildStyles()
