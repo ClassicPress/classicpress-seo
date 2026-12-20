@@ -15,6 +15,7 @@ const scripts = {
 	'assets/admin/src/assessor/index.js': 'assets/admin/js/assessor.js',
 	'assets/admin/src/metabox/post.js': 'assets/admin/js/post-metabox.js',
 	'assets/admin/src/metabox/term.js': 'assets/admin/js/term-metabox.js',
+	'assets/admin/src/metabox/user.js': 'assets/admin/js/user-metabox.js',
 }
 
 /**
