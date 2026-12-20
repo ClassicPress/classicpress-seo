@@ -30,7 +30,6 @@ const styles = {}
  */
 const globals = {
 	jquery: 'window.jQuery',
-	lodash: 'window.lodash',
 	'@wordpress/hooks': 'window.wp.hooks',
 }
 
