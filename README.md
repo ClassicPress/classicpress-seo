@@ -49,9 +49,10 @@ npm run build
 `build.mjs` lists each source file and its built file.
 
 ## Support
-If you need support for Classic SEO or find a bug, you have two choices:
+If you need support for Classic SEO or find a bug, you have three choices:
 - create an issue on the [issues page](https://github.com/ClassicPress/classicpress-seo/issues)
 - [create a topic](https://forums.classicpress.net/tags/classic-seo) in the ClassicPress forums.
+- post in the [#classic-seo channel on Zulip](https://classicpress.zulipchat.com/#narrow/channel/399246-classic-seo)
 
 ## Reporting Security Issues
 Disclose security issues to our team (security@classicpress.net)
