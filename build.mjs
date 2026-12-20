@@ -24,6 +24,7 @@ const scripts = {
 	'assets/admin/src/dashboard.js': 'assets/admin/js/dashboard.js',
 	'assets/admin/src/custom-fields.js': 'assets/admin/js/custom-fields.js',
 	'assets/admin/src/product-description.js': 'assets/admin/js/product-description.js',
+	'assets/admin/src/wplink.js': 'assets/admin/js/wplink.js',
 	'assets/admin/src/acf.js': 'assets/admin/js/acf.js',
 }
 
