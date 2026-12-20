@@ -13,6 +13,7 @@
     "@wordpress/autop": "2.5.1",
     "esbuild": "0.28.2",
     "lodash": "4.17.21",
+    "lodash-es": "4.17.21",
     "parse-english": "4.1.2",
     "parse-latin": "4.2.0",
     "sass": "2.2.0",
