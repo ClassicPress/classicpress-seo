@@ -11,7 +11,9 @@ import { writeFileSync } from 'node:fs'
  * Script entries: source file => built file.
  * The built files are in git, because the release ZIP ships them.
  */
-const scripts = {}
+const scripts = {
+	'assets/admin/src/assessor/index.js': 'assets/admin/js/assessor.js',
+}
 
 /**
  * Style entries: source file => built file.
@@ -56,6 +58,9 @@ async function buildScripts() {
 			target: 'es2017',
 			minify: true,
 			legalComments: 'none',
+			// The sentiment package can load other languages with a dynamic
+			// require. The assessor uses only English, so the glob is empty.
+			logOverride: { 'empty-glob': 'silent' },
 			plugins: [ globalsPlugin ],
 			logLevel: 'info',
 		} )
